@@ -57,7 +57,17 @@ Drafts stay in the current page's memory while you switch tools. Reloading or cl
 
 ## Terminal
 
-Use Node.js 22 or newer. From a source checkout or the extracted full kit, use the following commands.
+With Node.js 22 or newer, install [@cydeworklabs/fieldkit on npm](https://www.npmjs.com/package/@cydeworklabs/fieldkit) and try the example.
+
+```sh
+npm install --global @cydeworklabs/fieldkit@0.1.0
+fieldkit list
+fieldkit evidence sample | fieldkit evidence 2026-12-29 - --review
+```
+
+The example deliberately returns exit code 1. Rows 2 and 3 need a closer look. One test ran on a different revision and another lacks logs.
+
+To work from a source checkout or the extracted full kit, use the following commands.
 
 ```sh
 node cli.js list
@@ -67,15 +77,7 @@ node cli.js assist sample | node cli.js assist 2026-12-29 - --csv
 node cli.js locks 2026-12-29 previous-lock.json package-lock.json
 ```
 
-For a global install from the public release, run the following command. The download uses the same package as the scoped npm build.
-
-```sh
-npm install --global https://github.com/CydeWorkLabs/fieldkit/releases/download/v0.1.0/cydeworklabs-fieldkit-0.1.0.tgz
-fieldkit list
-fieldkit evidence sample | fieldkit evidence 2026-12-29 - --review
-```
-
-The last command intentionally exits with 1. The example has two criteria on hold. The package name is `@cydeworklabs/fieldkit`. Review the release checksum before installing any archive.
+You can also download [the npm tarball](https://github.com/CydeWorkLabs/fieldkit/releases/download/v0.1.0/cydeworklabs-fieldkit-0.1.0.tgz) from GitHub. Verify the file against [SHA256SUMS](https://github.com/CydeWorkLabs/fieldkit/releases/download/v0.1.0/SHA256SUMS.txt) before installing.
 
 ## Review seven workflows
 
