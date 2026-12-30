@@ -1,0 +1,50 @@
+{
+  "name": "@cydeworklabs/fieldkit",
+  "version": "0.1.0",
+  "description": "Twenty offline checks for maintainers and small businesses. Run CSV or JSON reports locally in the browser or terminal.",
+  "license": "MIT",
+  "author": "CydeWork Labs, LLC",
+  "homepage": "https://www.cydeworklabs.com/fieldkit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CydeWorkLabs/fieldkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CydeWorkLabs/fieldkit/issues"
+  },
+  "keywords": [
+    "offline",
+    "csv",
+    "developer-tools",
+    "invoices",
+    "code-review",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "commonjs",
+  "bin": {
+    "fieldkit": "cli.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "core.js",
+    "cli.js",
+    "review.js",
+    "tools/*.js",
+    "index.html",
+    "app.js",
+    "field.css",
+    "assets/",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
