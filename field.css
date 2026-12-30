@@ -1,0 +1,48 @@
+.skip{position:absolute;left:-200vw}.skip:focus{top:1rem;left:1rem;z-index:5;background:#161618;padding:.75rem}
+.cw-title span,#go span,#clear,.pick button[aria-pressed=true],#label,#context{color:var(--focus)}
+.cw-mast{padding-top:22px}.cw-kicker{margin-top:42px}.cw-title{margin:.1em 0 .15em}
+.layout{display:grid;grid-template-columns:minmax(252px,26%) minmax(0,1fr);gap:clamp(28px,4vw,74px);border-top:1px solid var(--line)}
+main,aside{min-width:0;padding-top:28px}
+.search{position:relative}.search input{width:100%;padding-right:62px}
+#clear{position:absolute;right:10px;top:0;font-size:.88rem}
+.pick,.actions,.commands,.commands>div{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.pick{gap:15px;margin:5px 0 10px}
+.pick button{font-size:.85rem;color:#ccc}
+.pick button[aria-pressed=true]{border-bottom:2px solid var(--hot)}
+nav button{display:flex;text-align:left;line-height:1.25;width:100%;align-items:center;border-bottom:1px solid var(--line);padding:11px 6px;gap:12px}
+nav small{font:12px var(--mono);color:var(--muted)}
+nav button[aria-current=true]{background:#ff4b3010;border-color:var(--hot)}
+nav button[aria-current=true] small,button:hover{color:var(--focus)}
+#mobile{display:none;width:100%;background:#101013}
+h2,h3{font-weight:510;letter-spacing:-.046em;line-height:1.18;margin:.3em 0}
+h2{font-size:clamp(29px,3vw,46px)}h3{font-size:clamp(23px,2.2vw,36px);margin:10px 0 20px}
+.commands{justify-content:space-between;border-top:1px solid var(--line);margin:22px 0 18px;padding-top:16px}
+.commands label,.actions,.commands>div,#download{font-size:.91rem}
+.commands input{margin-left:8px}.commands button,.actions button:not(#go),#download{border-bottom:1px solid #ffffff50}
+textarea{display:block;padding:14px;margin:8px 0 0;width:100%;max-width:100%;resize:vertical;background:#101014;border:1px solid #55545a;color:#f7f6f2;line-height:1.62;font-family:var(--mono);font-size:14px;border-radius:4px}
+.note,#matches,footer,#limit{color:var(--muted);font-size:14px;line-height:1.55;margin:12px 0 16px}#matches{font-size:11px}
+#go{background:var(--hot);color:#100807;padding:10px 20px;display:flex;align-items:center;font-weight:720;gap:24px;border-radius:4px}
+#go span{color:inherit;font-size:19px}#go:hover{background:#ff806a}
+#brief{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;background:#ff4b300e;border-left:2px solid var(--hot);text-align:left;font:14px/1.45 var(--mono);width:100%}
+#brief:after{content:'↓';color:var(--focus);font-size:19px}
+#error{padding:14px;border-left:3px solid var(--hot);background:#ff664419;margin-top:18px;overflow-wrap:anywhere}
+#results,footer{margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
+.scroll{max-width:100%;overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font:14px/1.4 var(--mono)}
+th,td{border-bottom:1px solid var(--line);padding:10px 15px 10px 0;min-width:85px;overflow-wrap:anywhere;max-width:320px}
+th{font:500 11px/1.4 var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.04em;overflow-wrap:normal;white-space:nowrap}
+@media(max-width:820px){
+ .layout{display:block}nav{display:none}#mobile{display:block}aside{padding-top:18px}
+ main{padding-top:10px}.cw-route{gap:5px;font-size:.88rem}
+ .commands,.actions{gap:10px 14px}.commands>div{gap:18px}.commands input{margin-left:4px}
+ #go{padding:9px 14px;gap:12px}.cw-top{gap:7px}.cw-kicker{margin-top:30px}
+ textarea{font-size:16px}.article{font-size:16px}
+}
+@media(max-width:360px){.cw-wordmark{font-size:18px}.cw-route{font-size:13px}.cw-route:after{display:none}}
+@media print{aside,.commands,textarea,.actions,.cw-top,button,#kind,#guide,.cw-kicker{display:none!important}.layout{display:block}*{color:#111!important;background:white!important}.scroll{overflow:visible}td,th{min-width:0;white-space:normal;font-size:10px}}
+
+.links{display:flex;flex-wrap:wrap;gap:0 24px;font-size:.9rem;margin-top:6px}
+.links a{display:inline-flex;align-items:center;color:var(--focus);min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.links a:hover{color:white}
+.layout.single{display:block;max-width:940px;margin:auto}
+@media print{.links{display:none}}

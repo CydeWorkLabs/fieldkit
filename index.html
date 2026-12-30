@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>Fieldkit • CydeWork Labs</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/cydework.css"><link rel="stylesheet" href="field.css">
+</head>
+<body>
+<a href="#work" class="skip">Skip to selected tool</a>
+<div class="cw-shell">
+<header class="cw-mast">
+ <div class="cw-top"><a class="cw-wordmark" href="https://www.cydeworklabs.com/"><img src="assets/mark.svg" alt=""><span>CydeWork <b>Labs</b></span></a>
+ <a href="https://github.com/CydeWorkLabs/fieldkit" class="cw-route">GitHub</a></div>
+ <div class="cw-kicker">Free tools &nbsp; / &nbsp; Runs locally</div>
+ <h1 class="cw-title">Fieldkit<span>.</span></h1>
+ <p class="cw-sub">20 tools for small businesses and maintainers. Run an example or check your own files on this device.</p>
+ <div class="links"><a id="kit" href="https://github.com/CydeWorkLabs/fieldkit/releases/download/v0.1.0/fieldkit.zip">Download all 20 ↓</a><a id="all" href="https://www.cydeworklabs.com/fieldkit/" hidden>Browse all 20 →</a></div>
+</header>
+<noscript>Enable JavaScript locally to run the checks. You can also use the Node command line.</noscript>
+<div class="layout">
+ <aside aria-label="Tool selector">
+  <div class="search"><input type="search" id="filter" class="cw-field" placeholder="Find a tool" aria-label="Search all tools"><button id="clear" type="button">Clear</button></div>
+  <div class="pick" aria-label="Filter by audience" role="group">
+   <button data-cat="All" aria-pressed="true">All</button>
+   <button data-cat="Business" aria-pressed="false">Business</button>
+   <button data-cat="Developers" aria-pressed="false">Developers</button>
+  </div>
+  <nav id="list" aria-label="Checks"></nav>
+  <select class="cw-field" id="mobile" aria-label="Choose a tool"></select>
+  <p id="matches" role="status" class="cw-meta"></p>
+ </aside>
+ <main id="work" tabindex="-1">
+  <div class="cw-meta" id="label"></div>
+  <h2 id="name"></h2><p id="desc" class="cw-sub"></p>
+  <div class="links"><a id="single" target="_blank" rel="noopener">Open this tool alone ↗</a><a id="solo">Download this tool ↓</a></div>
+  <button id="brief" hidden></button>
+  <section aria-label="Input">
+   <div class="commands"><label>Review date <input type="date" id="date" class="cw-field" required></label>
+    <div><button id="load">Open file</button><input hidden type="file" id="file" accept=".csv,.json,.txt">
+    <button id="sample">Use example</button></div>
+   </div>
+   <label for="source" id="kind" class="cw-meta"></label>
+   <textarea id="source" rows="6" wrap="off" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="guide"></textarea>
+   <p id="guide" class="note"></p>
+   <div class="actions"><button id="go">Run check <span aria-hidden="true">→</span></button><button id="template">Save example</button><button id="reset">Clear input</button></div>
+   <div id="error" role="alert" hidden></div>
+  </section>
+  <section id="results" aria-label="Results" hidden>
+   <div class="cw-meta" id="context"></div>
+   <h3 id="headline" aria-live="polite" tabindex="-1"></h3>
+   <div class="scroll" role="region" tabindex="0" aria-label="Report table"><table id="table"></table></div>
+   <p id="limit"></p><p class="note" id="note"></p>
+   <button id="download">Save results as CSV ↓</button>
+  </section>
+ </main>
+</div>
+<footer>Local session only. Use aliases for people. Closing this page discards edits. Review saved reports before sharing.</footer>
+</div>
+<script src="core.js"></script>
+<script src="tools/invoices.js"></script>
+<script src="tools/deposits.js"></script>
+<script src="tools/receipts.js"></script>
+<script src="tools/renewals.js"></script>
+<script src="tools/cash.js"></script>
+<script src="tools/margin.js"></script>
+<script src="tools/quotes.js"></script>
+<script src="tools/leads.js"></script>
+<script src="tools/scope.js"></script>
+<script src="tools/support.js"></script>
+<script src="tools/evidence.js"></script>
+<script src="tools/triage.js"></script>
+<script src="tools/repro.js"></script>
+<script src="tools/ownership.js"></script>
+<script src="tools/workload.js"></script>
+<script src="tools/archive.js"></script>
+<script src="tools/cloud.js"></script>
+<script src="tools/reruns.js"></script>
+<script src="tools/assist.js"></script>
+<script src="tools/locks.js"></script>
+<script src="app.js"></script>
+</body></html>
