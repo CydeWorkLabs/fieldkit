@@ -1,6 +1,6 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict');
-const {tools}=require('../core'); require('../operations');
+const {tools}=require('../index');
 const run=(id,data=tools.get(id).sample,day='2026-12-29')=>tools.get(id).run(data,day);
 const replace=(id,a,b)=>run(id,tools.get(id).sample.replace(a,b));
 

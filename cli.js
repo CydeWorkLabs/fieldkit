@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 const {readFileSync}=require('node:fs');
-const {tools,exportCSV}=require('./core');
-for(const name of ['books','operations','review','resources'])require('./'+name);
+const {exportCSV}=require('./core');
+const {tools}=require('./index');
 function main(args){
   if(!args.length||args[0]==='list'){
     for(const t of tools.values()) console.log(t.id.padEnd(12),t.name);
